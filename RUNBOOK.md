@@ -36,3 +36,6 @@ Lê fila.csv, confere via Windsor (get_data de youtube, após get_fields) se os 
 - Método testado (20/12): gerar cópia pequena (`ffmpeg -vf scale=540:960 -c:v libx264 -b:v 330k -c:a aac -b:a 64k`, < 3,8 MB), abrir https://www.tiktok.com/tiktokstudio/upload numa aba NOVA, `file_upload` no input type=file, digitar a legenda do `tiktok/<slug>.txt` na Descrição, "Programar" ou "Agora", Publicar. Depois cai em "Conteúdo sob análise" por alguns minutos.
 - O dono já agenda os próprios vídeos no TikTok às 08:00, 12:00 e 18:00.
 - DECISÃO DO DONO (20/12): os agendamentos de TikTok feitos por nós começam DEPOIS de 23/12 (a fila dele vai até 23/12 12:00). Usar "Programar" no TikTok Studio a partir de 24/12, nos horários 08:00, 12:00, 18:00 e 21:00 (fuso America/Sao_Paulo), um vídeo da fila.csv por horário, sem repetir horário já ocupado na lista de Publicações.
+
+## YouTube via Chrome (sem limite do Windsor)
+Studio > Criar > Enviar videos; file_upload da copia pequena (/home/claude/tiktok_pNN.mp4, ate ~3.8MB); preencher titulo/descricao (campos mudam de posicao quando aparecem hashtags sugeridas — conferir com screenshot); Avancar x3; Programar; data (calendario) + hora digitada; Programar; Ok. Abrir o Studio numa aba nova (tab antiga dorme).
