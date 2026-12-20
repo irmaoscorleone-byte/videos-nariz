@@ -1,0 +1,1 @@
+function bubl(x,y,w,h,txt,size,col='#fff',tc='#222'){return RC(x-w/2,y-h/2,w,h,col,{rx:26,sw:6})+PA(`M${x-30},${y+h/2-2} L${x-50},${y+h/2+40} L${x+10},${y+h/2-2}Z`,col,{sw:6})+TX(x,y+size*.35,size,txt,tc,{sw:0})}
