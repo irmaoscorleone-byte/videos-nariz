@@ -29,3 +29,9 @@ Objetivo: produzir 1 vídeo animado vertical (720x1280, 30 fps, ~60-90 s) de his
 
 ## Conferência (CEO/QA)
 Lê fila.csv, confere via Windsor (get_data de youtube, após get_fields) se os vídeos agendados existem e estão com o horário certo, se algum ficou público com erro ou sem título, e se faltam slots dos próximos 2 dias. Corrige com `youtube_update_video_details` quando for erro claro (título/descrição/horário). Escreve resumo curto em `relatorio_YYYY-MM-DD.md`.
+
+## TikTok (Neto do Francisco)
+- A API do Windsor NÃO funciona: o TikTok só baixa de domínios verificados (GitHub raw é recusado).
+- Só dá para postar pelo TikTok Studio no Chrome do dono (extensão Claude in Chrome), e só quando uma sessão com o Chrome conectado estiver ativa (tarefas agendadas na nuvem não alcançam o Chrome).
+- Método testado (20/12): gerar cópia pequena (`ffmpeg -vf scale=540:960 -c:v libx264 -b:v 330k -c:a aac -b:a 64k`, < 3,8 MB), abrir https://www.tiktok.com/tiktokstudio/upload numa aba NOVA, `file_upload` no input type=file, digitar a legenda do `tiktok/<slug>.txt` na Descrição, "Programar" ou "Agora", Publicar. Depois cai em "Conteúdo sob análise" por alguns minutos.
+- O dono já agenda os próprios vídeos no TikTok às 08:00, 12:00 e 18:00.
