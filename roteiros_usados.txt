@@ -66,3 +66,5 @@ O Casaco que Escrevia Bilhetes
 O Papagaio que Repetia o Amanhã
 A Porta no Fim do Corredor
 A Lâmpada que Só Acendia Quando Mentiam
+O Mapa que se Desenhava Sozinho
+O Espelho do Corredor
