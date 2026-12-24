@@ -58,4 +58,4 @@ data,slot,titulo,video_id,url
 04/01,18:00,O Guarda-Chuva que Guardava Abraços,guarda_chuva_abracos,pronto; falta agendar
 04/01,13:00,O Mapa que se Desenhava Sozinho,mapa_desenhava_sozinho,pronto - falta agendar (TikTok 12:00 / YouTube 13:00)
 04/01,09:00,O Despertador Entrou em Greve,despertador_greve,pronto - falta agendar (TikTok 08:00 / YouTube 09:00)
-2027-01-05,09:00,O Carrinho que Me Seguia,carrinho_me_seguia,upload pendente
+2027-01-05,09:00,O Carrinho que Me Seguia,PENDENTE (limite diário Windsor 1 upload/dia; subir após reset 24/12 05h BRT ou via Chrome Studio; publish_at 2027-01-05T09:00-03:00),https://raw.githubusercontent.com/irmaoscorleone-byte/videos-nariz/main/v/carrinho_me_seguia.mp4
