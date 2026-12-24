@@ -65,4 +65,4 @@ data,slot,titulo,video_id,url
 2027-01-05,21:00,A Caixinha de Música que Tocava Sozinha,caixinha_musica_sozinha,pronto; falta agendar
 2027-01-06,09:00,O Controle Remoto que Fugiu,controle_remoto_fugiu,pronto; falta agendar (TikTok 08:00 / YouTube 09:00)
 2027-01-06,18:00,A Máquina de Café que Escrevia Recados,O_R3Q2YbjGE,https://www.youtube.com/watch?v=O_R3Q2YbjGE,https://raw.githubusercontent.com/irmaoscorleone-byte/videos-nariz/main/v/maquina_cafe_recados.mp4
-2027-01-06,21:00,O Vizinho que Devolvia o que Eu Nunca Emprestei,PENDENTE_UPLOAD,https://raw.githubusercontent.com/irmaoscorleone-byte/videos-nariz/main/v/vizinho_devolvia.mp4
+2027-01-06,21:00,O Vizinho que Devolvia o que Eu Nunca Emprestei,PENDENTE (limite diário Windsor 1 upload/dia em 24/12; subir via Chrome Studio ou após reset; publish_at 2027-01-06T21:00-03:00),https://raw.githubusercontent.com/irmaoscorleone-byte/videos-nariz/main/v/vizinho_devolvia.mp4
