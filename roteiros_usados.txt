@@ -18,45 +18,31 @@ O Cachorro que Só Falava na Chuva
 O Livro com o Meu Nome; O Gato que Pediu Demissão
 O Quarto Tripulante
 ; O Cavaleiro que Só Sabia FugirO Bilhete na Geladeira
-
 A Impressora do Amanhã
-
 O Aprendiz que Só Sabia Fazer Chover
 A Pizza que Eu Não Pedi
-
 O Urso que Alugou Meu Sofá
-
 O Elevador com Um Andar a Mais
-
 A Cabine de Fotos que Mostrava o Futuro
 O Coelho Síndico
-
 O Gigante que Fingia Ser Montanha
-
 O Mapa que se Desenhava Sozinho
 O Ladrão de Meias
-
 A Estrela que Sumiu
 O Gênio Aposentado
 O Pinguim do Freezer
 O Convidado Número 13 (O Ano Velho)
-
 O Troll que Cobrava Segredos
-
 As Resoluções que Ganharam Vida
 O Eco do Porão
-
 A Rua que se Repetia
 A Lanterna que Acendia Saudades
 A Janela em Frente
 O Satélite que Escrevia Meu Nome
 A Galinha do Ranking
-
 A Árvore de Natal que Crescia à Noite
-
 O Despertador da Vovó
 O Bolo que Chegava Antes da Festa
-
 O Semáforo que Só Abria pra Mim
 A Babá Eletrônica
 A Caixa de Correio da Lua
@@ -89,29 +75,20 @@ A Barbearia que Cortava Medos
 O Porteiro que Anotava Quem Ainda Ia Chegar
 O Espantalho que Mudava de Lugar
 O Ponto de Ônibus que Parava no Ontem
-
 A Gaveta que Guardava o Que Eu Perdi
 O Fotógrafo que Só Revelava Quem Faltava
 O Sorveteiro de Antigamente
 O Farol que Acendia pra Quem Estava Perdido
 A Biblioteca dos Dias Emprestados
-
 O Cobertor que Só Esquentava com Saudade
 O Carrossel que Girava pra Trás
-
 A Estufa de Saudades
-
 A Lavanderia que Lavava Pesadelos
 O Pescador que Fisgava Lembranças
-
 A Cama que Esquentava o Lado Vazio
-
 O Trem que Parava na Estação Calma
-
 O Orelhão que Tocava pra Mim
-
 O Poço que Devolvia os Pedidos
-
 A Chave que Abria a Casa da Minha Infância
 O Telefone de Lata que Atendeu
 O Táxi das Corridas de Volta
@@ -120,5 +97,4 @@ A Xícara que Nunca Esfriava
 O Martelo que Consertava Saudades
 O Sapateiro que Consertava Caminhos
 O Sinal da Escola que Tocou Pra Mim
-
 A Balança que Pesava o que Eu Carregava
